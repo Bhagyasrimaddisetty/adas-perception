@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+output/
+*.mp4
+*.avi
+data/sample_frames/*.mp4
+.env
+.DS_Store
